@@ -1,12 +1,12 @@
-// The Crown, The Shrug, The Skeleton
+// It Was The Cat (Drumstick Still In Mouth)
 //
-// A golden retriever wearing a crooked gold paper crown and a
-// gravy-stained napkin bib sits at the head of a ruined Christmas
-// table, shrugging with a fork still held in one paw. In front of
-// the dog lies a picked-clean turkey skeleton, surrounded by
-// toppled wine glasses and bright cranberry spills. The dog wears
-// the wide-eyed innocent expression of a culprit caught red-pawed,
-// as if the destroyed Christmas dinner happened entirely by itself.
+// A golden retriever in a gold paper crown is caught mid-bite with
+// a whole glazed turkey drumstick still in its mouth, gravy dripping
+// from its chin, one gravy-covered paw raised in a hopeless shrug
+// of fake innocence. Beside the picked-clean turkey skeleton on the
+// Christmas table, cranberry pawprints trail across the tablecloth
+// while a small shocked cat stares in disbelief. The dog's sideways
+// guilty eyes insist it was the cat, and the evidence says otherwise.
 //
 // This program validates the bundled entry.png picture and copies
 // it byte-for-byte into the output directory chosen by the runner.
