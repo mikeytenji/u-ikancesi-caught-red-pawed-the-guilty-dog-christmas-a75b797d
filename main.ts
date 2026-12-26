@@ -1,12 +1,14 @@
-// It Was The Cat (Drumstick Still In Mouth)
+// An Angel, Honestly (Drumstick Behind His Back)
 //
-// A golden retriever in a gold paper crown is caught mid-bite with
-// a whole glazed turkey drumstick still in its mouth, gravy dripping
-// from its chin, one gravy-covered paw raised in a hopeless shrug
-// of fake innocence. Beside the picked-clean turkey skeleton on the
-// Christmas table, cranberry pawprints trail across the tablecloth
-// while a small shocked cat stares in disbelief. The dog's sideways
-// guilty eyes insist it was the cat, and the evidence says otherwise.
+// A golden retriever stands beside the wrecked Christmas dinner
+// table doing his best angel impression: a crooked glowing halo
+// tilted over one ear, front paws clasped sweetly in prayer, eyes
+// raised in exaggerated fake innocence. The act collapses on
+// inspection, because one huge glazed turkey drumstick is hidden
+// behind his back, poking out in plain sight and dripping gravy
+// onto the floor. On the table sits the picked-clean turkey
+// skeleton among overturned glasses, spilled cranberry sauce,
+// Christmas crackers, and gravy pawprints leading straight to him.
 //
 // This program validates the bundled entry.png picture and copies
 // it byte-for-byte into the output directory chosen by the runner.

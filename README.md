@@ -1,6 +1,6 @@
-# It Was The Cat (Drumstick Still In Mouth)
+# An Angel, Honestly (Drumstick Behind His Back)
 
-A golden retriever in a gold paper crown is caught mid-bite with a whole glazed turkey drumstick still in its mouth, gravy dripping from its chin and one gravy-covered paw raised in a hopeless shrug of fake innocence. Beside the picked-clean turkey skeleton on the Christmas table, cranberry pawprints trail across the tablecloth while a small shocked cat stares in disbelief. The dog's sideways guilty eyes insist it was the cat; the evidence, still being chewed, says otherwise.
+A golden retriever stands beside the wrecked Christmas dinner table doing his best angel impression: a crooked glowing halo tilted over one ear, front paws clasped sweetly in prayer, eyes raised in exaggerated fake innocence. The act collapses on inspection — one huge glazed turkey drumstick is hidden behind his back, poking out in plain sight and dripping gravy onto the floor. On the table sits the picked-clean turkey skeleton among overturned glasses, spilled cranberry sauce, Christmas crackers, and a trail of gravy pawprints leading straight to him. Heavenly face; the evidence is right behind him.
 
 The bundled `main.ts` program validates `entry.png` beside it before publishing anything: it checks the PNG signature bytes, enforces the 1048576-byte size limit, reads the IHDR chunk to confirm the picture is exactly 1024 by 1024, and verifies the IEND trailer at the end of the file. Once every check passes, it copies the picture byte-for-byte into the directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`, with relative paths resolved against `MAKEFUN_BOT_DIR`), then re-reads the copy and compares it against the source to prove the output is identical.
 
